@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ff3b2f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".42" r=".55">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <!-- 바닥 그림자 -->
+  <ellipse cx="256" cy="452" rx="120" ry="14" fill="#000" opacity=".12"/>
+  <g fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 왼팔 (더블 바이셉스) -->
+    <path d="M178 250 L104 262" stroke-width="58" fill="none"/>
+    <path d="M100 262 L112 150" stroke-width="46" fill="none"/>
+    <circle cx="136" cy="218" r="46" stroke="none"/>
+    <circle cx="114" cy="128" r="33" stroke="none"/>
+    <!-- 오른팔 -->
+    <path d="M334 250 L408 262" stroke-width="58" fill="none"/>
+    <path d="M412 262 L400 150" stroke-width="46" fill="none"/>
+    <circle cx="376" cy="218" r="46" stroke="none"/>
+    <circle cx="398" cy="128" r="33" stroke="none"/>
+    <!-- 승모근 + 몸통 (V자) -->
+    <path d="M214 196 Q256 186 298 196 L330 236 L182 236 Z" stroke-width="10"/>
+    <path d="M158 236 Q256 214 354 236 Q352 262 330 296 L306 418 Q256 434 206 418 L182 296 Q160 262 158 236 Z" stroke-width="8"/>
+    <!-- 머리 -->
+    <circle cx="256" cy="150" r="50" stroke="none"/>
+  </g>
+  <!-- 헤어밴드 -->
+  <path d="M207 138 Q256 120 305 138 L304 156 Q256 139 208 156 Z" fill="#1d1d24"/>
+  <path d="M300 140 L326 128 L322 150 Z" fill="#1d1d24"/>
+  <!-- 얼굴 -->
+  <path d="M236 168 l10 0 M266 168 l10 0" stroke="#1d1d24" stroke-width="7" stroke-linecap="round"/>
+  <path d="M240 184 Q256 196 272 184" stroke="#1d1d24" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- 가슴 · 복근 · 이두 라인 -->
+  <g fill="none" stroke="#ff5a36" stroke-width="7" stroke-linecap="round" opacity=".9">
+    <path d="M196 262 Q226 286 252 266"/>
+    <path d="M316 262 Q286 286 260 266"/>
+    <path d="M256 262 L256 404"/>
+    <path d="M226 318 L246 320 M266 320 L286 318"/>
+    <path d="M228 352 L246 354 M266 354 L284 352"/>
+    <path d="M232 384 L246 386 M266 386 L280 384"/>
+    <path d="M112 206 Q136 186 162 204"/>
+    <path d="M400 206 Q376 186 350 204"/>
+  </g>
+</svg>
